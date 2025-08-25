@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="swaglabs.testcases.integration.CheckoutPage">
+        <methods>
+          <include name="ITC_03_VerifyCartIconDisplay"/>
+          <include name="tearDown"/>
+          <include name="ITC_15_VerifySpecialCharactersInForm"/>
+          <include name="ITC_10_VerifyCheckoutWithOnlyFirstName"/>
+          <include name="ITC_05_VerifyLastNameFieldDisplay"/>
+          <include name="ITC_14_VerifyFormFieldInputFunctionality"/>
+          <include name="ITC_07_VerifyCancelButtonDisplay"/>
+          <include name="ITC_01_VerifyCheckoutPageTitle"/>
+          <include name="ITC_04_VerifyFirstNameFieldDisplay"/>
+          <include name="ITC_13_VerifyCancelButtonFunctionality"/>
+          <include name="ITC_11_VerifyCheckoutWithFirstAndLastName"/>
+          <include name="ITC_12_VerifyCheckoutWithAllValidData"/>
+          <include name="verifyPageOpen"/>
+          <include name="ITC_02_VerifyMenuButtonDisplay"/>
+          <include name="ITC_06_VerifyPostalCodeFieldDisplay"/>
+          <include name="ITC_09_VerifyCheckoutWithoutAnyData"/>
+          <include name="driverSetup"/>
+          <include name="ITC_16_VerifyCompleteCheckoutFlow"/>
+          <include name="ITC_08_VerifyContinueButtonDisplay"/>
+        </methods>
+      </class> <!-- swaglabs.testcases.integration.CheckoutPage -->
+      <class name="swaglabs.testcases.integration.LoginPage">
+        <methods>
+          <include name="ITC_03_isDisplayed3"/>
+          <include name="ITC_02_isDisplayed2"/>
+          <include name="ITC_10_isDisplayed10"/>
+          <include name="ITC_05_isDisplayed5"/>
+          <include name="driverSetup"/>
+          <include name="verifyPageOpen"/>
+          <include name="ITC_11_isDisplayed11"/>
+          <include name="ITC_04_isDisplayed4"/>
+          <include name="loginDataDrivenTest"/>
+          <include name="ITC_01_isDisplayed1"/>
+          <include name="ITC_07_isDisplayed7"/>
+          <include name="tearDown"/>
+          <include name="ITC_06_isDisplayed6"/>
+          <include name="ITC_09_isDisplayed9"/>
+          <include name="ITC_08_isDisplayed8"/>
+        </methods>
+      </class> <!-- swaglabs.testcases.integration.LoginPage -->
+      <class name="swaglabs.testcases.integration.SideBar">
+        <methods>
+          <include name="ITC_05_VerifyLogoutFunctionality"/>
+          <include name="driverSetup"/>
+          <include name="ITC_08_VerifySidebarToggleFunctionality"/>
+          <include name="ITC_02_VerifyCloseButtonDisplayAndFunctionality"/>
+          <include name="verifyPageOpen"/>
+          <include name="ITC_01_VerifyOpenButtonDisplayAndFunctionality"/>
+          <include name="ITC_04_VerifyAboutLinkFunctionality"/>
+          <include name="ITC_03_VerifyAllItemsLinkFunctionality"/>
+          <include name="ITC_07_VerifyAllSidebarElementsDisplay"/>
+          <include name="tearDown"/>
+          <include name="ITC_06_VerifyResetAppStateFunctionality"/>
+          <include name="ITC_09_VerifyAllSidebarElementsEnabled"/>
+        </methods>
+      </class> <!-- swaglabs.testcases.integration.SideBar -->
+      <class name="swaglabs.testcases.integration.InventoryPage">
+        <methods>
+          <include name="ITC_33_VerifyFleeceJacketRemoveFunctionality"/>
+          <include name="ITC_14_VerifyFleeceJacketAddToCartFunctionality"/>
+          <include name="ITC_24_VerifyRemoveMultipleItemsFromCart"/>
+          <include name="ITC_35_VerifyRedShirtRemoveFunctionality"/>
+          <include name="ITC_28_VerifyAddAndRemoveToggleFunctionality"/>
+          <include name="ITC_04_VerifySortDropdownDisplayAndFunctionality"/>
+          <include name="verifyPageOpen"/>
+          <include name="ITC_21_VerifyFacebookLinkFunctionality"/>
+          <include name="ITC_19_VerifyFooterElementsDisplay"/>
+          <include name="ITC_11_VerifyBoltShirtProductDisplay"/>
+          <include name="ITC_18_VerifyRedShirtAddToCartFunctionality"/>
+          <include name="ITC_25_VerifyAllProductDetailsAreNotEmpty"/>
+          <include name="ITC_09_VerifyBikeLightProductDisplay"/>
+          <include name="ITC_15_VerifyOnesieProductDisplay"/>
+          <include name="ITC_20_VerifyTwitterLinkFunctionality"/>
+          <include name="ITC_01_VerifySwagLabsLogoDisplay"/>
+          <include name="ITC_27_VerifyAllAddToCartButtonsInitialState"/>
+          <include name="ITC_02_VerifyMenuButtonDisplayAndFunctionality"/>
+          <include name="ITC_16_VerifyOnesieAddToCartFunctionality"/>
+          <include name="ITC_03_VerifyCartButtonDisplayAndFunctionality"/>
+          <include name="driverSetup"/>
+          <include name="ITC_13_VerifyFleeceJacketProductDisplay"/>
+          <include name="ITC_34_VerifyOnesieRemoveFunctionality"/>
+          <include name="ITC_26_VerifyAllProductImagesDisplay"/>
+          <include name="ITC_08_VerifyBackpackRemoveFunctionality"/>
+          <include name="ITC_06_VerifyBackpackProductDetails"/>
+          <include name="ITC_30_VerifyCompleteUserJourney"/>
+          <include name="ITC_23_VerifyAddMultipleItemsToCart"/>
+          <include name="ITC_29_VerifyPageLayoutIntegrity"/>
+          <include name="ITC_32_VerifyBoltShirtRemoveFunctionality"/>
+          <include name="tearDown"/>
+          <include name="ITC_10_VerifyBikeLightAddToCartFunctionality"/>
+          <include name="ITC_07_VerifyBackpackAddToCartFunctionality"/>
+          <include name="ITC_12_VerifyBoltShirtAddToCartFunctionality"/>
+          <include name="ITC_31_VerifyBikeLightRemoveFunctionality"/>
+          <include name="ITC_22_VerifyLinkedInLinkFunctionality"/>
+          <include name="ITC_17_VerifyRedShirtProductDisplay"/>
+          <include name="ITC_05_VerifyBackpackProductDisplay"/>
+        </methods>
+      </class> <!-- swaglabs.testcases.integration.InventoryPage -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

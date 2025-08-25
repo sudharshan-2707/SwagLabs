@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-23T16:04:32 IST" name="Browser Suite" finished-at="2025-08-23T16:05:53 IST" duration-ms="80687">
+    <groups>
+    </groups>
+    <test started-at="2025-08-23T16:04:32 IST" name="Browser Test" finished-at="2025-08-23T16:05:53 IST" duration-ms="80687">
+      <class name="swaglabs.testcases.integration.LoginPage">
+        <test-method is-config="true" signature="driverSetup(java.lang.String)[pri:0, instance:swaglabs.testcases.integration.LoginPage@40005471]" started-at="2025-08-23T16:04:25 IST" name="driverSetup" finished-at="2025-08-23T16:04:32 IST" duration-ms="7818" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverSetup -->
+        <test-method is-config="true" signature="verifyPageOpen()[pri:0, instance:swaglabs.testcases.integration.LoginPage@40005471]" started-at="2025-08-23T16:04:32 IST" name="verifyPageOpen" finished-at="2025-08-23T16:04:33 IST" duration-ms="575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageOpen -->
+        <test-method signature="ITC_01_isDisplayed1()[pri:0, instance:swaglabs.testcases.integration.LoginPage@40005471]" started-at="2025-08-23T16:04:33 IST" name="ITC_01_isDisplayed1" finished-at="2025-08-23T16:04:34 IST" duration-ms="1192" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ITC_01_isDisplayed1 -->
+        <test-method signature="ITC_02_isDisplayed2()[pri:0, instance:swaglabs.testcases.integration.LoginPage@40005471]" started-at="2025-08-23T16:04:34 IST" name="ITC_02_isDisplayed2" finished-at="2025-08-23T16:04:34 IST" duration-ms="144" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ITC_02_isDisplayed2 -->
+        <test-method signature="ITC_03_isDisplayed3()[pri:0, instance:swaglabs.testcases.integration.LoginPage@40005471]" started-at="2025-08-23T16:04:34 IST" name="ITC_03_isDisplayed3" finished-at="2025-08-23T16:04:35 IST" duration-ms="118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ITC_03_isDisplayed3 -->
+        <test-method signature="ITC_04_isDisplayed4()[pri:0, instance:swaglabs.testcases.integration.LoginPage@40005471]" started-at="2025-08-23T16:04:35 IST" name="ITC_04_isDisplayed4" finished-at="2025-08-23T16:04:35 IST" duration-ms="133" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ITC_04_isDisplayed4 -->
+        <test-method signature="ITC_05_isDisplayed5()[pri:0, instance:swaglabs.testcases.integration.LoginPage@40005471]" started-at="2025-08-23T16:04:35 IST" name="ITC_05_isDisplayed5" finished-at="2025-08-23T16:04:35 IST" duration-ms="107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ITC_05_isDisplayed5 -->
+        <test-method signature="ITC_06_isDisplayed6()[pri:0, instance:swaglabs.testcases.integration.LoginPage@40005471]" started-at="2025-08-23T16:04:35 IST" name="ITC_06_isDisplayed6" finished-at="2025-08-23T16:04:35 IST" duration-ms="119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ITC_06_isDisplayed6 -->
+        <test-method signature="ITC_07_isDisplayed7()[pri:0, instance:swaglabs.testcases.integration.LoginPage@40005471]" started-at="2025-08-23T16:04:35 IST" name="ITC_07_isDisplayed7" finished-at="2025-08-23T16:04:35 IST" duration-ms="157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ITC_07_isDisplayed7 -->
+        <test-method signature="ITC_08_isDisplayed8()[pri:0, instance:swaglabs.testcases.integration.LoginPage@40005471]" started-at="2025-08-23T16:04:35 IST" name="ITC_08_isDisplayed8" finished-at="2025-08-23T16:04:35 IST" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ITC_08_isDisplayed8 -->
+        <test-method signature="ITC_09_isDisplayed9()[pri:0, instance:swaglabs.testcases.integration.LoginPage@40005471]" started-at="2025-08-23T16:04:35 IST" name="ITC_09_isDisplayed9" finished-at="2025-08-23T16:04:35 IST" duration-ms="146" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ITC_09_isDisplayed9 -->
+        <test-method signature="ITC_10_isDisplayed10()[pri:0, instance:swaglabs.testcases.integration.LoginPage@40005471]" started-at="2025-08-23T16:04:35 IST" name="ITC_10_isDisplayed10" finished-at="2025-08-23T16:04:36 IST" duration-ms="134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ITC_10_isDisplayed10 -->
+        <test-method signature="ITC_11_isDisplayed11()[pri:0, instance:swaglabs.testcases.integration.LoginPage@40005471]" started-at="2025-08-23T16:04:36 IST" name="ITC_11_isDisplayed11" finished-at="2025-08-23T16:04:36 IST" duration-ms="218" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ITC_11_isDisplayed11 -->
+        <test-method signature="loginDataDrivenTest()[pri:0, instance:swaglabs.testcases.integration.LoginPage@40005471]" started-at="2025-08-23T16:04:36 IST" name="loginDataDrivenTest" finished-at="2025-08-23T16:05:53 IST" duration-ms="77339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginDataDrivenTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:swaglabs.testcases.integration.LoginPage@40005471]" started-at="2025-08-23T16:05:53 IST" name="tearDown" finished-at="2025-08-23T16:05:56 IST" duration-ms="2226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- swaglabs.testcases.integration.LoginPage -->
+    </test> <!-- Browser Test -->
+  </suite> <!-- Browser Suite -->
+</testng-results>
